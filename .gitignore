@@ -1,0 +1,21 @@
+# Настройки IDE
+.idea/
+.vscode/
+
+# Сборка
+/game
+*.exe
+*.o
+*.obj
+*.d
+*.pdb
+*.ilk
+/build/
+/cmake-build-*/
+
+# Сохранения игры
+/save.bin
+/save.bin.tmp
+
+# Локальный отчёт проверки памяти
+/memory-check-results.txt
