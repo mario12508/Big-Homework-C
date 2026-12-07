@@ -1,4 +1,4 @@
-.PHONY: all build-and-run clean rebuild
+.PHONY: all build-and-run clean rebuild san
 
 CFLAGS = -std=c11 -finput-charset=UTF-8 -fexec-charset=UTF-8
 SRCS = main.c game.c hero.c item.c list.c monster.c rng.c save.c io.c combat.c
@@ -34,3 +34,6 @@ endif
 rebuild:
 	$(MAKE) clean
 	$(MAKE) all
+
+san:
+	gcc -g -O0 -fsanitize=address,undefined,leak -fno-omit-frame-pointer $(SRCS) -o game
